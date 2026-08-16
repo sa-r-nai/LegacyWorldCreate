@@ -1,0 +1,13 @@
+{
+  "legacyworldcreate.custom_world.title": "사용자 지정 세계 설정",
+  "legacyworldcreate.custom_world.page": "페이지 %s / %s",
+  "legacyworldcreate.custom_world.previous": "이전",
+  "legacyworldcreate.custom_world.next": "다음",
+  "legacyworldcreate.custom_world.reset": "초기화",
+  "legacyworldcreate.custom_world.feature": "생성 요소",
+  "legacyworldcreate.custom_world.slider": "%s: %s",
+  "legacyworldcreate.custom_world.size": "생성 크기",
+  "legacyworldcreate.custom_world.tries": "생성 시도",
+  "legacyworldcreate.custom_world.min_height": "최소 높이",
+  "legacyworldcreate.custom_world.max_height": "최대 높이"
+}

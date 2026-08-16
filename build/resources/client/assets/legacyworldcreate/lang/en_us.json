@@ -1,0 +1,13 @@
+{
+  "legacyworldcreate.custom_world.title": "Custom World Settings",
+  "legacyworldcreate.custom_world.page": "Page %s / %s",
+  "legacyworldcreate.custom_world.previous": "Previous",
+  "legacyworldcreate.custom_world.next": "Next",
+  "legacyworldcreate.custom_world.reset": "Reset",
+  "legacyworldcreate.custom_world.feature": "Generation Feature",
+  "legacyworldcreate.custom_world.slider": "%s: %s",
+  "legacyworldcreate.custom_world.size": "Generation Size",
+  "legacyworldcreate.custom_world.tries": "Generation Attempts",
+  "legacyworldcreate.custom_world.min_height": "Minimum Height",
+  "legacyworldcreate.custom_world.max_height": "Maximum Height"
+}
